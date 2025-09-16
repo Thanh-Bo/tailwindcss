@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Additional styling if needed */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+}
